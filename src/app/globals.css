@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+/* Your custom styles (now you can use @apply normally) */
+:root { color-scheme: light dark; }
+html, body { height: 100%; }
+
+body {
+  /* These are Tailwind utilities; with v4 they work after the @import line above */
+  @apply bg-white text-zinc-900 dark:bg-zinc-950 dark:text-zinc-100 antialiased;
+}
+
+/* Optional helpers */
+.container { @apply max-w-5xl mx-auto px-4; }
+.section-title { @apply text-2xl md:text-3xl font-semibold tracking-tight mb-6; }
+.card { @apply rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white/70 dark:bg-zinc-900/60 shadow-sm; }
+.badge { @apply inline-flex items-center rounded-full border border-zinc-200 dark:border-zinc-800 px-3 py-1 text-sm; }
